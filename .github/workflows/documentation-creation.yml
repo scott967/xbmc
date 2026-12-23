@@ -2,7 +2,7 @@ name: Doxygen Action
 
 on:
   push:
-    branches: [ master, main, Matrix, Leia ]
+    branches: [ master, Piers ]
 
 permissions:
   contents: read
@@ -20,8 +20,8 @@ jobs:
           fetch-depth: 0
 
       - name: Extract branch name
-        run: echo "##[set-output name=branch;]$(echo ${GITHUB_REF#refs/heads/})"
         id: extract_branch
+        run: echo "branch=${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
 
       - name: Set target dirs
         run: |
@@ -30,13 +30,13 @@ jobs:
              sed -i 's/.*HTML_OUTPUT.*=.*/HTML_OUTPUT = ..\/build\/kodi-base/' ./docs/doxygen/Doxyfile.doxy
 
       - name: Doxygen Action kodi-dev-kit
-        uses: mattnotmitt/doxygen-action@1.12.0
+        uses: mattnotmitt/doxygen-action@edge
         with:
           doxyfile-path: "./Doxyfile"
           working-directory: "./xbmc/addons/kodi-dev-kit/doxygen"
 
       - name: Doxygen Action Kodi Base
-        uses: mattnotmitt/doxygen-action@1.12.0
+        uses: mattnotmitt/doxygen-action@edge
         with:
           doxyfile-path: "./Doxyfile.doxy"
           working-directory: "./docs/doxygen"
