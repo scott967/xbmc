@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  contents: write
 
 jobs:
   build:
@@ -57,7 +58,14 @@ jobs:
           publish_branch: main
           destination_dir: ${{ steps.extract_branch.outputs.branch }}
           publish_dir: "./build"
-      
+
+      - name: Deploy docs to fork Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+            github_token: ${{ secrets.GITHUB_TOKEN }}
+            publish_branch: gh-pages
+            publish_dir: ./build
+
       - name: Upload documentation build
         uses: actions/upload-artifact@v4
         with:
