@@ -1,15 +1,16 @@
 name: Doxygen Action
 
 on:
+  workflow_dispatch:
   push:
-    branches: [ master, Piers ]
+    branches: [ master, Piers, test_doxy ]
 
 permissions:
   contents: read
 
 jobs:
   build:
-    if: github.repository == 'xbmc/xbmc'
+    if: github.repository == 'scott967/xbmc'
     runs-on: ubuntu-latest
     concurrency:
       group: ${{ github.workflow }}-${{ github.ref }}
@@ -22,6 +23,11 @@ jobs:
       - name: Extract branch name
         id: extract_branch
         run: echo "branch=${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
+      
+      - name: Verify extracted branch
+        run: |
+          echo "Extracted branch: ${{ steps.extract_branch.outputs.branch }}"
+          test -n "${{ steps.extract_branch.outputs.branch }}"
 
       - name: Set target dirs
         run: |
@@ -37,15 +43,17 @@ jobs:
 
       - name: Doxygen Action Kodi Base
         uses: mattnotmitt/doxygen-action@edge
+
         with:
           doxyfile-path: "./Doxyfile.doxy"
           working-directory: "./docs/doxygen"
 
       - name: Deploy docs
+        if: false
         uses: peaceiris/actions-gh-pages@v3
         with:
           deploy_key: ${{ secrets.DOC_ACTIONS_DEPLOY_KEY }}
-          external_repository: xbmc/docs.kodi.tv
+          external_repository: scott967/docs.kodi.tv
           publish_branch: main
           destination_dir: ${{ steps.extract_branch.outputs.branch }}
           publish_dir: "./build"
