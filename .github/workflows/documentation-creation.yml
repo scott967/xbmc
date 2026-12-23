@@ -57,3 +57,10 @@ jobs:
           publish_branch: main
           destination_dir: ${{ steps.extract_branch.outputs.branch }}
           publish_dir: "./build"
+      
+      - name: Upload documentation build
+        uses: actions/upload-artifact@v4
+        with:
+          name: documentation-${{ github.run_id }}
+          path: ./build
+          if-no-files-found: error
