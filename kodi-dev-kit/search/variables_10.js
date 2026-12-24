@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['sample_5frate_0',['sample_rate',['../group__cpp__kodi__addon__game___defs___environment_types.html#a5cd2077a80052e0e93450f6259fa5f92',1,'game_system_timing']]],
+  ['scale_5fx_1',['scale_x',['../structfbo__scale.html#aaf8d46599d1d648c254798c7fb1c02a8',1,'fbo_scale']]],
+  ['scale_5fy_2',['scale_y',['../structfbo__scale.html#a0b3536c4b6730a293854fc9ffdece558',1,'fbo_scale']]],
+  ['selected_3',['selected',['../group__cpp__kodi__gui__dialogs___select___defs.html#a9ee682957ef18956fbe33afe9b6222fa',1,'SSelectionEntry']]],
+  ['set_5fcount_4',['set_count',['../group__cpp__kodi__addon__game___defs___retro_achievements_types.html#aa2a41f233e3e25fe04ec6ff76328c35e',1,'game_rc_achievement_sets']]],
+  ['set_5fid_5',['set_id',['../group__cpp__kodi__addon__game___defs___retro_achievements_types.html#aa8f3d4a4f1ece563299129e78cd7a00f',1,'game_rc_achievement_details']]],
+  ['setfastforwarding_6',['SetFastForwarding',['../struct_addon_to_kodi_func_table___game.html#a52a8374e4ddcb724053522a65bb68d03',1,'AddonToKodiFuncTable_Game']]],
+  ['sets_7',['sets',['../group__cpp__kodi__addon__game___defs___retro_achievements_types.html#ad2bf935bd48a4563fc1b2e046c0158c1',1,'game_rc_achievement_sets']]],
+  ['size_8',['size',['../group__cpp__kodi__addon__game___defs___audio_stream.html#a854352f53b148adc24983a58a1866d66',1,'game_stream_audio_packet::size'],['../group__cpp__kodi__addon__game___defs___video_stream.html#a854352f53b148adc24983a58a1866d66',1,'game_stream_video_packet::size'],['../group__cpp__kodi__addon__videocodec___defs___k_o_d_i___d_r_m___f_r_a_m_e___d_e_s_c_r_i_p_t_o_r.html#ab2c6b258f02add8fdf4cfc7c371dd772',1,'KODI_DRM_OBJECT::size'],['../struct_s_t_a_t___s_t_r_u_c_t_u_r_e.html#af931a8871310b4dad23f0f0b0f623560',1,'STAT_STRUCTURE::size'],['../struct_v_f_s_dir_entry.html#af931a8871310b4dad23f0f0b0f623560',1,'VFSDirEntry::size']]],
+  ['skipblocks_9',['skipBlocks',['../group__cpp__kodi__addon__inputstream___defs___stream_encryption___d_e_m_u_x___c_r_y_p_t_o___i_n_f_o.html#a4fd49bcaed1b3b123366fa262840b33c',1,'DEMUX_CRYPTO_INFO']]],
+  ['source_5fpath_10',['source_path',['../structvideo__shader__pass.html#a7185b9daf1af3b15efc4d777cc2986b4',1,'video_shader_pass']]],
+  ['srgb_5ffbo_11',['srgb_fbo',['../structfbo__scale.html#a760dd5459f967982964fa0580bbe7a22',1,'fbo_scale']]],
+  ['startstream_12',['StartStream',['../struct_addon_to_kodi_func_table___game.html#a57870fbdd13bf3e77fe6342893b907ec',1,'AddonToKodiFuncTable_Game']]],
+  ['state_13',['state',['../struct_j_o_y_s_t_i_c_k___b_a_t_t_e_r_y.html#ae380b30dd2ce7126f2150040772264e6',1,'JOYSTICK_BATTERY']]],
+  ['statustime_14',['statusTime',['../struct_s_t_a_t___s_t_r_u_c_t_u_r_e.html#aa9d053a15dedce8092183dbcf02bb7b9',1,'STAT_STRUCTURE']]],
+  ['stencil_15',['stencil',['../group__cpp__kodi__addon__game___defs___hardware_framebuffer.html#af01d4df622c64194e81ba777b3abc4b9',1,'game_hw_rendering_properties']]],
+  ['strcountries_16',['strCountries',['../struct_p_v_r___p_r_o_v_i_d_e_r.html#aa0fe6a3df009e47487ba1a7c05f08ef6',1,'PVR_PROVIDER']]],
+  ['strdveltype_17',['strDVELType',['../group__cpp__kodi__addon__videocodec___defs___v_i_d_e_o_c_o_d_e_c___p_i_c_t_u_r_e.html#acfdde4e5332601ce2e4fadc485e15aac',1,'VIDEOCODEC_PICTURE']]],
+  ['stride_18',['stride',['../group__cpp__kodi__addon__videocodec___defs___v_i_d_e_o_c_o_d_e_c___p_i_c_t_u_r_e.html#a136e8e78229ecd4a0329f6b1eb757a2f',1,'VIDEOCODEC_PICTURE']]],
+  ['strlanguages_19',['strLanguages',['../struct_p_v_r___p_r_o_v_i_d_e_r.html#ae12ac40f9ae8095cb459561bbdf01e01',1,'PVR_PROVIDER']]],
+  ['submitted_5fscore_20',['submitted_score',['../group__cpp__kodi__addon__game___defs___retro_achievements_types.html#a1124203e29fbe0e23a0072fb8ef802de',1,'game_rc_leaderboard_scoreboard']]],
+  ['success_21',['success',['../group__cpp__kodi__addon__game___defs___retro_achievements_types.html#a7960f9c558f9ee2c3d4a8fdea096fb56',1,'game_rc_login_result']]],
+  ['supports_5fpoweroff_22',['supports_poweroff',['../struct_j_o_y_s_t_i_c_k___i_n_f_o.html#aada82c5a7c890d306f6b3d691244e126',1,'JOYSTICK_INFO']]],
+  ['supports_5fvfs_23',['supports_vfs',['../struct_addon_props___game.html#a8e8e2f9080b614d0cdf295b2b85541c1',1,'AddonProps_Game']]],
+  ['sw_5fframebuffer_24',['sw_framebuffer',['../group__cpp__kodi__addon__game___defs___stream_types.html#a22a517a106c4ca8f5a3ac48c07a11e36',1,'game_stream_properties::[union].__unnamed0__::sw_framebuffer'],['../group__cpp__kodi__addon__game___defs___stream_types.html#aa79ae23e6a15fa96b5d9487a52709a53',1,'game_stream_buffer::[union].__unnamed0__::sw_framebuffer'],['../group__cpp__kodi__addon__game___defs___stream_types.html#a75d082a8e580f90018053c42dc02b2a6',1,'game_stream_packet::[union].__unnamed0__::sw_framebuffer']]]
+];

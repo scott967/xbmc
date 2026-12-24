@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['vfs_5fcache_5fstatus_5fdata_0',['VFS_CACHE_STATUS_DATA',['../struct_v_f_s___c_a_c_h_e___s_t_a_t_u_s___d_a_t_a.html',1,'']]],
+  ['vfsdirentry_1',['VFSDirEntry',['../struct_v_f_s_dir_entry.html',1,'']]],
+  ['vfsgetdirectorycallbacks_2',['VFSGetDirectoryCallbacks',['../struct_v_f_s_get_directory_callbacks.html',1,'']]],
+  ['vfsproperty_3',['VFSProperty',['../struct_v_f_s_property.html',1,'']]],
+  ['vfsurl_4',['VFSURL',['../struct_v_f_s_u_r_l.html',1,'']]],
+  ['vfsurl_5',['VFSUrl',['../classkodi_1_1addon_1_1_v_f_s_url.html',1,'kodi::addon']]],
+  ['video_5fshader_6',['video_shader',['../structvideo__shader.html',1,'']]],
+  ['video_5fshader_5flut_7',['video_shader_lut',['../structvideo__shader__lut.html',1,'']]],
+  ['video_5fshader_5fparameter_8',['video_shader_parameter',['../structvideo__shader__parameter.html',1,'']]],
+  ['video_5fshader_5fpass_9',['video_shader_pass',['../structvideo__shader__pass.html',1,'']]],
+  ['videocodec_5finitdata_10',['VIDEOCODEC_INITDATA',['../struct_v_i_d_e_o_c_o_d_e_c___i_n_i_t_d_a_t_a.html',1,'']]],
+  ['videocodec_5fpicture_11',['VIDEOCODEC_PICTURE',['../group__cpp__kodi__addon__videocodec___defs___v_i_d_e_o_c_o_d_e_c___p_i_c_t_u_r_e.html#struct_v_i_d_e_o_c_o_d_e_c___p_i_c_t_u_r_e',1,'']]],
+  ['videocodec_5fplatform_5fbuffer_12',['VIDEOCODEC_PLATFORM_BUFFER',['../group__cpp__kodi__addon__videocodec___defs___v_i_d_e_o_c_o_d_e_c___p_l_a_t_f_o_r_m___b_u_f_f_e_r.html#struct_v_i_d_e_o_c_o_d_e_c___p_l_a_t_f_o_r_m___b_u_f_f_e_r',1,'']]],
+  ['videocodecinitdata_13',['VideoCodecInitdata',['../classkodi_1_1addon_1_1_video_codec_initdata.html',1,'kodi::addon']]],
+  ['videostreamdetail_14',['VideoStreamDetail',['../class_x_b_m_c_addon_1_1xbmc_1_1_video_stream_detail.html',1,'XBMCAddon::xbmc']]],
+  ['visualizationtrack_15',['VisualizationTrack',['../classkodi_1_1addon_1_1_visualization_track.html',1,'kodi::addon']]]
+];

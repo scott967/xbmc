@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['3_201_20braces_0',['3.1. Braces',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1231',1,'']]],
+  ['3_201_20if_20else_1',['3.3.1. if else',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1234',1,'']]],
+  ['3_202_20indentation_2',['3.2. Indentation',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1232',1,'']]],
+  ['3_202_20switch_20case_3',['3.3.2. switch case',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1235',1,'']]],
+  ['3_203_201_20if_20else_4',['3.3.1. if else',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1234',1,'']]],
+  ['3_203_202_20switch_20case_5',['3.3.2. switch case',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1235',1,'']]],
+  ['3_203_203_20try_20catch_6',['3.3.3. try catch',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1236',1,'']]],
+  ['3_203_20control_20statements_7',['3.3. Control statements',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1233',1,'']]],
+  ['3_203_20try_20catch_8',['3.3.3. try catch',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1236',1,'']]],
+  ['3_204_20whitespace_9',['3.4. Whitespace',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1237',1,'']]],
+  ['3_205_20vertical_20alignment_10',['3.5. Vertical alignment',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1238',1,'']]],
+  ['3_206_20superfluous_20void_11',['3.6. Superfluous &lt;span class=&quot;tt&quot;&gt;void&lt;/span&gt;',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1239',1,'']]],
+  ['3_207_20exceptions_20to_20the_20formatting_20rules_20for_20better_20readability_12',['3.7. Exceptions to the Formatting Rules For Better Readability',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1240',1,'']]],
+  ['3_20button_20maps_13',['3. Button maps',['../d5/d06/group__cpp__kodi__addon__peripheral___docs___controller_input___button_maps.html#autotoc_md14',1,'']]],
+  ['3_20control_20statements_14',['3.3. Control statements',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1233',1,'']]],
+  ['3_20enums_15',['8.3. Enums',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1259',1,'']]],
+  ['3_20formatting_16',['3. Formatting',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1229',1,'']]],
+  ['3_20handling_20events_17',['3. Handling events',['../d3/d96/group__cpp__kodi__addon__peripheral___docs___lifetime___events.html#autotoc_md29',1,'']]],
+  ['3_20null_20vs_20nullptr_18',['12.3. &lt;span class=&quot;tt&quot;&gt;NULL&lt;/span&gt; vs &lt;span class=&quot;tt&quot;&gt;nullptr&lt;/span&gt;',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1281',1,'']]],
+  ['3_20overriding_20virtual_20functions_19',['11.3. Overriding virtual functions',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1274',1,'']]],
+  ['3_20pointer_20and_20reference_20types_20',['5.3. Pointer and reference types',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1247',1,'']]],
+  ['3_20try_20catch_21',['3.3.3. try catch',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1236',1,'']]]
+];

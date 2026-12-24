@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['rangeselector_0',['RangeSelector',['../dc/d9e/class_c_g_u_i_slider_control.html#a1043488d00a9576561cc22c0845f037e',1,'CGUISliderControl']]],
+  ['reactivate_1',['Reactivate',['../d7/dbc/_g_u_i_dialog_addon_info_8h.html#af3004ee1a6d236a735b2c1e4cc101f93',1,'GUIDialogAddonInfo.h']]],
+  ['reason_2',['Reason',['../de/d8f/group__jsonrpc.html#gaf14250f9529f8711d3a1f3b86c12af6f',1,'JSONRPC']]],
+  ['recurseorphaned_3',['RecurseOrphaned',['../d8/d83/namespace_a_d_d_o_n.html#a826c96d24cb9dbd14c1ffbf7c3ff9add',1,'ADDON']]],
+  ['reductionresult_4',['ReductionResult',['../dc/d64/_video_buffer_8h.html#a722715cfeef81c7eba606c74ab722cca',1,'VideoBuffer.h']]],
+  ['releasestatus_5',['ReleaseStatus',['../de/dfb/group__games.html#ga76da1e197aff7f2ff83368eeaec844e0',1,'KODI::GAME']]],
+  ['releasetype_6',['ReleaseType',['../d8/d58/_album_8h.html#a44acb3be292fa2a1f49b2bcb7f108bc1',1,'Album.h']]],
+  ['render_5fhandle_7',['RENDER_HANDLE',['../df/dcc/namespace_k_o_d_i_1_1_r_e_t_r_o.html#a2806f3ade17d62aa7ff6067a27936661',1,'KODI::RETRO']]],
+  ['render_5forder_8',['RENDER_ORDER',['../d5/d52/_graphic_context_8h.html#a4c1acd5554fdf474410340c47862e45c',1,'GraphicContext.h']]],
+  ['renderfeature_9',['RENDERFEATURE',['../df/dcc/namespace_k_o_d_i_1_1_r_e_t_r_o.html#ab33193bed6fbd3c7c8497968ddc87ea9',1,'KODI::RETRO']]],
+  ['rendermethod_10',['RenderMethod',['../d2/d9d/_linux_renderer_g_l_8h.html#a5fe24eb8283305ce3b9a1b3eb7866460',1,'RenderMethod:&#160;LinuxRendererGL.h'],['../d3/d63/_linux_renderer_g_l_e_s_8h.html#a5fe24eb8283305ce3b9a1b3eb7866460',1,'RenderMethod:&#160;LinuxRendererGLES.h'],['../df/def/_renderer_base_8h.html#a5fe24eb8283305ce3b9a1b3eb7866460',1,'RenderMethod:&#160;RendererBase.h']]],
+  ['rendermethods_11',['RenderMethods',['../d0/d1d/_base_renderer_8h.html#a1d709315636196dbcc752d85df454533',1,'BaseRenderer.h']]],
+  ['renderorder_12',['RenderOrder',['../d5/d0b/_g_u_i_window_8h.html#a739b531258250216de56a131024d13ba',1,'GUIWindow.h']]],
+  ['renderquality_13',['RenderQuality',['../d2/d9d/_linux_renderer_g_l_8h.html#a4f1ccaa1bf5a9f2eb01b28977be52960',1,'RenderQuality:&#160;LinuxRendererGL.h'],['../d3/d63/_linux_renderer_g_l_e_s_8h.html#a4f1ccaa1bf5a9f2eb01b28977be52960',1,'RenderQuality:&#160;LinuxRendererGLES.h']]],
+  ['renderstereomode_14',['RenderStereoMode',['../df/dda/_render_system_types_8h.html#af498c9034ec5e9a94ed55812b7da6727',1,'RenderSystemTypes.h']]],
+  ['renderstereoview_15',['RenderStereoView',['../df/dda/_render_system_types_8h.html#ab18582297bae2f5857e6f4cc67a17d81',1,'RenderSystemTypes.h']]],
+  ['renumbermode_16',['RenumberMode',['../dc/dc4/namespace_p_v_r.html#af24349e9a0cea940469d095b696956ab',1,'PVR']]],
+  ['repeat_17',['Repeat',['../dc/d7e/namespace_k_o_d_i_1_1_p_l_a_y_l_i_s_t.html#ade1c7271f2eeadf25e369c7477a5ba8c',1,'KODI::PLAYLIST']]],
+  ['repeatstate_18',['RepeatState',['../dc/d7e/namespace_k_o_d_i_1_1_p_l_a_y_l_i_s_t.html#ab021541f02630089526e76563ce3729e',1,'KODI::PLAYLIST']]],
+  ['replaceexistingfile_19',['ReplaceExistingFile',['../d3/d4a/class_c_g_u_i_dialog_video_manager.html#ab291a24e4ba645241ae1e6717516fe39',1,'CGUIDialogVideoManager']]],
+  ['resolution_20',['RESOLUTION',['../d9/dbb/_resolution_8h.html#abd0374c748530a64a72872c43b2cc828',1,'Resolution.h']]],
+  ['restoreresult_21',['RestoreResult',['../dd/de7/namespace_k_o_d_i_1_1_g_a_m_e.html#a97bbcf4607d932b3ce912e14942c14fb',1,'KODI::GAME']]],
+  ['result_22',['Result',['../da/d9a/class_p_v_r_1_1_c_g_u_i_dialog_p_v_r_guide_search.html#aa7fb58bb91159981a1300d1ce5bc3f97',1,'PVR::CGUIDialogPVRGuideSearch']]],
+  ['resultcode_23',['ResultCode',['../d1/da4/struct_x_f_i_l_e_1_1_c_file_1_1_read_line_result.html#a78cd9c218833862f97f8aa924632e8d9',1,'XFILE::CFile::ReadLineResult::ResultCode'],['../df/dd8/struct_x_f_i_l_e_1_1_i_file_1_1_read_line_result.html#ab2187895a2accb70c6e3a2f161516ac1',1,'XFILE::IFile::ReadLineResult::ResultCode'],['../da/dd2/struct_c_file_1_1_read_line_result.html#a78cd9c218833862f97f8aa924632e8d9',1,'CFile::ReadLineResult::ResultCode']]],
+  ['returnformat_24',['ReturnFormat',['../dc/dfa/class_c_date_time.html#adc432b4e926b7958b1dd4d015f9c29c8',1,'CDateTime']]]
+];

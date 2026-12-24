@@ -1,0 +1,25 @@
+var class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs =
+[
+    [ "CaptureSavestate", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a78a8e2099e910779d73d6da9159ad844", null ],
+    [ "CreateFile", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a31ec9b858fb73045eb736cd5f1113a1b", null ],
+    [ "CreatePlayback", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#abd7a243710d4a1ba073d2b0880932ec6", null ],
+    [ "Deserialize", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#aad2c2f9e0cbc22f4677e405e284639e9", null ],
+    [ "ExpectFailedDiscAddition", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a0ae744532e5a3bc6ef619fef2a651bad", null ],
+    [ "ExpectRewindCursorSaveRoundtrip", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a25b4bfbfd0f3105cb06da51ddd34c6e0", null ],
+    [ "ExpectRewindDiscEditSaveRejected", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#afedae6db6115e3843940ae4545f7a880", null ],
+    [ "ExpectRewindPreviewResume", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a211adcadf0e01ea51e21aef5ac114df6", null ],
+    [ "ExpectSavestateCanBeCreated", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#adcfe3d0c61f267759d11ecd450b1f021", null ],
+    [ "ExpectUnsupportedSavestateRejected", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#aaa929892ee0d65e2d1c53a2c202a2956", null ],
+    [ "InitializeGameplay", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a56393e7c0ee2f75ee1da5233248a6bf2", null ],
+    [ "RestoreFailureLatched", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#ad49f949521c2dd3c4c2b00988be1d195", null ],
+    [ "SetUp", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a98b974dcb0c300222bfa16a178cc18e0", null ],
+    [ "StartPlaying", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a7e577c651cb5647bff865abc7c7156f1", null ],
+    [ "TearDown", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a5c24e6a4b445f7ac0e81f3ccde9c0c9a", null ],
+    [ "WriteSavestate", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#afee73485f6239a7a55b9771608602870", null ],
+    [ "m_client", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a533f91cd2296491534c1cceae9cc2b20", null ],
+    [ "m_core", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#ac724d0fc0837a5e9bc2440fb9ae3e5bd", null ],
+    [ "m_files", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a1ff00fdff64b14bf8641ce7c9640291f", null ],
+    [ "m_input", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a0281e1a2972bc936b18c244d762bf66d", null ],
+    [ "m_playback", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a8013d4ace86880a936328bb50c28ba3c", null ],
+    [ "m_playbackEnvironment", "de/d76/class_k_o_d_i_1_1_g_a_m_e_1_1_test_game_client_discs.html#a5d5947f04598bacf08945354b4eeb0fe", null ]
+];

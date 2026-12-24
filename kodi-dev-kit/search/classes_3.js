@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['demux_5fcrypto_5finfo_0',['DEMUX_CRYPTO_INFO',['../group__cpp__kodi__addon__inputstream___defs___stream_encryption___d_e_m_u_x___c_r_y_p_t_o___i_n_f_o.html#struct_d_e_m_u_x___c_r_y_p_t_o___i_n_f_o',1,'']]],
+  ['demux_5fpacket_1',['DEMUX_PACKET',['../group__cpp__kodi__addon__inputstream___defs___interface___d_e_m_u_x___p_a_c_k_e_t.html#struct_d_e_m_u_x___p_a_c_k_e_t',1,'']]],
+  ['dialog_2',['Dialog',['../class_x_b_m_c_addon_1_1xbmcgui_1_1_dialog.html',1,'XBMCAddon::xbmcgui']]],
+  ['dialogprogress_3',['DialogProgress',['../class_x_b_m_c_addon_1_1xbmcgui_1_1_dialog_progress.html',1,'XBMCAddon::xbmcgui']]],
+  ['dialogprogressbg_4',['DialogProgressBG',['../class_x_b_m_c_addon_1_1xbmcgui_1_1_dialog_progress_b_g.html',1,'XBMCAddon::xbmcgui']]],
+  ['driverprimitive_5',['DriverPrimitive',['../structkodi_1_1addon_1_1_driver_primitive.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_6',['DynamicCStructHdl',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrcapabilities_2c_20pvr_5faddon_5fcapabilities_20_3e_7',['DynamicCStructHdl&lt; PVRCapabilities, PVR_ADDON_CAPABILITIES &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrchannel_2c_20pvr_5fchannel_20_3e_8',['DynamicCStructHdl&lt; PVRChannel, PVR_CHANNEL &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrchannelgroup_2c_20pvr_5fchannel_5fgroup_20_3e_9',['DynamicCStructHdl&lt; PVRChannelGroup, PVR_CHANNEL_GROUP &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrchannelgroupmember_2c_20pvr_5fchannel_5fgroup_5fmember_20_3e_10',['DynamicCStructHdl&lt; PVRChannelGroupMember, PVR_CHANNEL_GROUP_MEMBER &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrdescrambleinfo_2c_20pvr_5fdescramble_5finfo_20_3e_11',['DynamicCStructHdl&lt; PVRDescrambleInfo, PVR_DESCRAMBLE_INFO &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrepgtag_2c_20epg_5ftag_20_3e_12',['DynamicCStructHdl&lt; PVREPGTag, EPG_TAG &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrintsettingdefinition_2c_20pvr_5fint_5fsetting_5fdefinition_20_3e_13',['DynamicCStructHdl&lt; PVRIntSettingDefinition, PVR_INT_SETTING_DEFINITION &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrprovider_2c_20pvr_5fprovider_20_3e_14',['DynamicCStructHdl&lt; PVRProvider, PVR_PROVIDER &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrrecording_2c_20pvr_5frecording_20_3e_15',['DynamicCStructHdl&lt; PVRRecording, PVR_RECORDING &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrsettingdefinition_2c_20pvr_5fsetting_5fdefinition_20_3e_16',['DynamicCStructHdl&lt; PVRSettingDefinition, PVR_SETTING_DEFINITION &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrsettingkeyvaluepair_2c_20pvr_5fsetting_5fkey_5fvalue_5fpair_20_3e_17',['DynamicCStructHdl&lt; PVRSettingKeyValuePair, PVR_SETTING_KEY_VALUE_PAIR &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrsignalstatus_2c_20pvr_5fsignal_5fstatus_20_3e_18',['DynamicCStructHdl&lt; PVRSignalStatus, PVR_SIGNAL_STATUS &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrstreamproperty_2c_20pvr_5fnamed_5fvalue_20_3e_19',['DynamicCStructHdl&lt; PVRStreamProperty, PVR_NAMED_VALUE &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrstringsettingdefinition_2c_20pvr_5fstring_5fsetting_5fdefinition_20_3e_20',['DynamicCStructHdl&lt; PVRStringSettingDefinition, PVR_STRING_SETTING_DEFINITION &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrtimer_2c_20pvr_5ftimer_20_3e_21',['DynamicCStructHdl&lt; PVRTimer, PVR_TIMER &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrtimertype_2c_20pvr_5ftimer_5ftype_20_3e_22',['DynamicCStructHdl&lt; PVRTimerType, PVR_TIMER_TYPE &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrtypeintvalue_2c_20pvr_5fattribute_5fint_5fvalue_20_3e_23',['DynamicCStructHdl&lt; PVRTypeIntValue, PVR_ATTRIBUTE_INT_VALUE &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]],
+  ['dynamiccstructhdl_3c_20pvrtypestringvalue_2c_20pvr_5fattribute_5fstring_5fvalue_20_3e_24',['DynamicCStructHdl&lt; PVRTypeStringValue, PVR_ATTRIBUTE_STRING_VALUE &gt;',['../classkodi_1_1addon_1_1_dynamic_c_struct_hdl.html',1,'kodi::addon']]]
+];

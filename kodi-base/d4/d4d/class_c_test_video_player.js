@@ -1,0 +1,27 @@
+var class_c_test_video_player =
+[
+    [ "CTestVideoPlayer", "d4/d4d/class_c_test_video_player.html#a8e252489ec3771f390cee82d853e83f9", null ],
+    [ "~CTestVideoPlayer", "d4/d4d/class_c_test_video_player.html#ad3cb372fa190b1a3d142cece0f30f60f", null ],
+    [ "AddSubtitleStream", "d4/d4d/class_c_test_video_player.html#af5885aaf4d67872cd6056bb32f9919ce", null ],
+    [ "GetHasAudio", "d4/d4d/class_c_test_video_player.html#a6d6c04fb53bad4457fb789c727e28c8d", null ],
+    [ "GetHasVideo", "d4/d4d/class_c_test_video_player.html#a035daa32fb6998533d5ab6815be66ee0", null ],
+    [ "InvokeEvaluateIsStreaming", "d4/d4d/class_c_test_video_player.html#a803b70752fb6371aad129f1a19649c3b", null ],
+    [ "InvokeForgetSubtitleSelection", "d4/d4d/class_c_test_video_player.html#a5183058602365b49c5e5ba2a2c592dcb", null ],
+    [ "InvokeGetBookmarkPos", "d4/d4d/class_c_test_video_player.html#a040b4ca9ffa66c4da30a1abaedfe5917", null ],
+    [ "InvokeGetNextBookmark", "d4/d4d/class_c_test_video_player.html#a7e4976a4cdc4c2704751156e443afa07", null ],
+    [ "InvokeGetPreviousBookmark", "d4/d4d/class_c_test_video_player.html#a921edb2d442a3f06cc764d6a12fb02df", null ],
+    [ "InvokeOpenFileInPlace", "d4/d4d/class_c_test_video_player.html#aec0d9d5968a06b325f32e002a6ed47c9", null ],
+    [ "InvokeShouldDeferSync", "d4/d4d/class_c_test_video_player.html#a10cb61ce4fc6ec5a941f3deacad4594c", null ],
+    [ "InvokeUpdateClosingItem", "d4/d4d/class_c_test_video_player.html#af3ef9560e58d610774734672dfce2f9c", null ],
+    [ "InvokeUpdateContentState", "d4/d4d/class_c_test_video_player.html#abf5dc05b7d256f3d2908760733e9ec04", null ],
+    [ "InvokeUpdateHasVideoAudio", "d4/d4d/class_c_test_video_player.html#a17e9bbf94eaf0d9a4d3bfa8319f75e4e", null ],
+    [ "InvokeUpdatePlayState", "d4/d4d/class_c_test_video_player.html#a80396ec422935509ced3a267d0c3b412", null ],
+    [ "SetCurrentAudioId", "d4/d4d/class_c_test_video_player.html#adb72efc0ea49142634e8c19a0733827d", null ],
+    [ "SetCurrentSubtitle", "d4/d4d/class_c_test_video_player.html#a891ef6124a8585c203608ea6c0a3d032", null ],
+    [ "SetCurrentVideoId", "d4/d4d/class_c_test_video_player.html#a8b812241223df303fda4d0c320eace0a", null ],
+    [ "SetDemuxer", "d4/d4d/class_c_test_video_player.html#a8231a487ffc4332607797f1d67be64b7", null ],
+    [ "SetHasAudio", "d4/d4d/class_c_test_video_player.html#ad742e9040dc129a3475aceeb90095540", null ],
+    [ "SetHasVideo", "d4/d4d/class_c_test_video_player.html#a26968189a08d3d60a1c902dacd445ad2", null ],
+    [ "SetInputStream", "d4/d4d/class_c_test_video_player.html#aeffb661d70df7455c18bbf73e9f44547", null ],
+    [ "SetItem", "d4/d4d/class_c_test_video_player.html#ad4cb9f9ee8197b93432c4825d00056ab", null ]
+];

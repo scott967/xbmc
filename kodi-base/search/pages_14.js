@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['label_20control_0',['Label Control',['../de/d35/_label__control.html',1,'skin_controls']]],
+  ['label_20control_1',['Fade label control',['../d2/dd7/_fade__label__control.html',1,'skin_controls']]],
+  ['labels_2',['labels',['../de/d35/_label__control.html#Label_Control_sect2',1,'Auto size labels'],['../de/d35/_label__control.html#Label_Control_sect3',1,'Multi-line labels']]],
+  ['language_20standard_3',['2. Language standard',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1228',1,'']]],
+  ['leia_4',['Kodi v18 (Leia)',['../d5/d11/modules__infolabels_boolean_conditions.html#modules_rm_infolabels_booleans_v18',1,'']]],
+  ['length_5',['Line length',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1230',1,'']]],
+  ['library_6',['Library',['../d5/d11/modules__infolabels_boolean_conditions.html#modules__infolabels_boolean_conditions_Library',1,'']]],
+  ['library_20built_20in_20s_7',['Library built-in&apos;s',['../d0/d3e/page__list_of_built_in_functions.html#built_in_functions_8',1,'']]],
+  ['libretro_20s_20retropad_8',['6. Translating Kodi controller to libretro&apos;s &quot;RetroPad&quot;',['../db/d99/group__cpp__kodi__addon__peripheral___docs___lifetime___translating.html#autotoc_md32',1,'']]],
+  ['line_20labels_9',['Multi-line labels',['../de/d35/_label__control.html#Label_Control_sect3',1,'']]],
+  ['line_20length_10',['Line length',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1230',1,'']]],
+  ['list_11',['List',['../de/da5/bug.html',1,'Bug List'],['../da/d58/deprecated.html',1,'Deprecated List'],['../d9/dea/_game__controller__list.html',1,'Game Controller List'],['../dd/da0/todo.html',1,'Todo List']]],
+  ['list_20container_12',['List Container',['../dc/d4d/_fixed__list__container.html',1,'Fixed List Container'],['../d7/d75/_list__container.html',1,'List Container'],['../d1/d1c/_wrap__list__container.html',1,'Wrap List Container']]],
+  ['list_20control_13',['Group List Control',['../d9/dbd/_group__list__control.html',1,'skin_controls']]],
+  ['list_20item_20info_14',['List item info',['../d0/d29/_game__control.html#Game_Control_sect3',1,'List item info'],['../da/d5a/_game__controller.html#Game_Controller_sect5',1,'List item info']]],
+  ['list_20of_20built_20in_20functions_15',['List of built-in functions',['../d0/d3e/page__list_of_built_in_functions.html',1,'general_parts']]],
+  ['list_20of_20infolabels_20and_20boolean_20conditions_16',['List of Infolabels and Boolean conditions',['../d5/d11/modules__infolabels_boolean_conditions.html#modules_list_infolabels_booleans',1,'']]],
+  ['listitem_17',['ListItem',['../d5/d11/modules__infolabels_boolean_conditions.html#modules__infolabels_boolean_conditions_ListItem',1,'']]],
+  ['lists_18',['11.6. Constructor Initialization Lists',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1277',1,'']]],
+  ['local_20functions_19',['6.2. Local functions',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1252',1,'']]],
+  ['location_20',['Peripheral location',['../da/d5a/_game__controller.html#Game_Controller_sect4',1,'']]],
+  ['logging_21',['10. Logging',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1270',1,'']]],
+  ['loops_22',['12.5. &lt;span class=&quot;tt&quot;&gt;for&lt;/span&gt; loops',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1283',1,'']]]
+];

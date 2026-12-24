@@ -1,0 +1,12 @@
+var struct___d_i_s_p_l_a_y_c_o_n_f_i_g___g_e_t___a_d_v_a_n_c_e_d___c_o_l_o_r___i_n_f_o__2_1_1_0fstru7bd226b32eb82389d8d153073037f6e9 =
+[
+    [ "advancedColorActive", "dc/d16/struct___d_i_s_p_l_a_y_c_o_n_f_i_g___g_e_t___a_d_v_a_n_c_e_d___c_o_l_o_r___i_n_f_o__2_1_1_0fstru7bd226b32eb82389d8d153073037f6e9.html#a93e7066171f383a0c5a4d09670df8690", null ],
+    [ "advancedColorLimitedByPolicy", "dc/d16/struct___d_i_s_p_l_a_y_c_o_n_f_i_g___g_e_t___a_d_v_a_n_c_e_d___c_o_l_o_r___i_n_f_o__2_1_1_0fstru7bd226b32eb82389d8d153073037f6e9.html#a3b9008a070a1301c29b156a1d67e561b", null ],
+    [ "advancedColorSupported", "dc/d16/struct___d_i_s_p_l_a_y_c_o_n_f_i_g___g_e_t___a_d_v_a_n_c_e_d___c_o_l_o_r___i_n_f_o__2_1_1_0fstru7bd226b32eb82389d8d153073037f6e9.html#ad82bc1ee76aaf53a4dbedafc684e8cd1", null ],
+    [ "highDynamicRangeSupported", "dc/d16/struct___d_i_s_p_l_a_y_c_o_n_f_i_g___g_e_t___a_d_v_a_n_c_e_d___c_o_l_o_r___i_n_f_o__2_1_1_0fstru7bd226b32eb82389d8d153073037f6e9.html#afc4b2f41552d61ba68d038fba90baf32", null ],
+    [ "highDynamicRangeUserEnabled", "dc/d16/struct___d_i_s_p_l_a_y_c_o_n_f_i_g___g_e_t___a_d_v_a_n_c_e_d___c_o_l_o_r___i_n_f_o__2_1_1_0fstru7bd226b32eb82389d8d153073037f6e9.html#afccc7c7d6ecf1813753f0159537832e5", null ],
+    [ "reserved", "dc/d16/struct___d_i_s_p_l_a_y_c_o_n_f_i_g___g_e_t___a_d_v_a_n_c_e_d___c_o_l_o_r___i_n_f_o__2_1_1_0fstru7bd226b32eb82389d8d153073037f6e9.html#a79a1c5c61882d89bd742f6a5d2e66be7", null ],
+    [ "reserved1", "dc/d16/struct___d_i_s_p_l_a_y_c_o_n_f_i_g___g_e_t___a_d_v_a_n_c_e_d___c_o_l_o_r___i_n_f_o__2_1_1_0fstru7bd226b32eb82389d8d153073037f6e9.html#a9f3112269837e28f22dff7a23ec14789", null ],
+    [ "wideColorSupported", "dc/d16/struct___d_i_s_p_l_a_y_c_o_n_f_i_g___g_e_t___a_d_v_a_n_c_e_d___c_o_l_o_r___i_n_f_o__2_1_1_0fstru7bd226b32eb82389d8d153073037f6e9.html#a31ae78b05409340a22e122b4b0185b19", null ],
+    [ "wideColorUserEnabled", "dc/d16/struct___d_i_s_p_l_a_y_c_o_n_f_i_g___g_e_t___a_d_v_a_n_c_e_d___c_o_l_o_r___i_n_f_o__2_1_1_0fstru7bd226b32eb82389d8d153073037f6e9.html#a7a43a2bb33702518c7efe0d97e0eb925", null ]
+];

@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['addon_5faction_0',['ADDON_ACTION',['../group__cpp__kodi__gui___defs__action__ids.html#ga62be855be162fe7ce2ceaf15fcb53a4a',1,'action_ids.h']]],
+  ['addon_5fimg_5fcolor_1',['ADDON_IMG_COLOR',['../group__cpp__kodi__addon__imagedecoder___defs___a_d_d_o_n___i_m_g___c_o_l_o_r.html#gaa9a7322dd74e842f11ea025b0ccfa101',1,'imagedecoder.h']]],
+  ['addon_5fimg_5fexposure_5fmode_2',['ADDON_IMG_EXPOSURE_MODE',['../group__cpp__kodi__addon__imagedecoder___defs___a_d_d_o_n___i_m_g___e_x_p_o_s_u_r_e___m_o_d_e.html#ga91ae701cb426d8188520e39e821c7a14',1,'imagedecoder.h']]],
+  ['addon_5fimg_5fexposure_5fprogram_3',['ADDON_IMG_EXPOSURE_PROGRAM',['../group__cpp__kodi__addon__imagedecoder___defs___a_d_d_o_n___i_m_g___e_x_p_o_s_u_r_e___p_r_o_g_r_a_m.html#ga0541a6513e40cb923d41d6dbfba685e1',1,'imagedecoder.h']]],
+  ['addon_5fimg_5fflash_5ftype_4',['ADDON_IMG_FLASH_TYPE',['../group__cpp__kodi__addon__imagedecoder___defs___a_d_d_o_n___i_m_g___f_l_a_s_h___t_y_p_e.html#gab778ae006d610afbd417cda6edfb88ca',1,'imagedecoder.h']]],
+  ['addon_5fimg_5ffmt_5',['ADDON_IMG_FMT',['../group__cpp__kodi__addon__imagedecoder___defs___a_d_d_o_n___i_m_g___f_m_t.html#ga4b8b2d6979320bff40f52da217efcbfe',1,'imagedecoder.h']]],
+  ['addon_5fimg_5flight_5fsource_6',['ADDON_IMG_LIGHT_SOURCE',['../group__cpp__kodi__addon__imagedecoder___defs___a_d_d_o_n___i_m_g___l_i_g_h_t___s_o_u_r_c_e.html#gac51fad65ab53652721c5348867a4ddaa',1,'imagedecoder.h']]],
+  ['addon_5fimg_5fmetering_5fmode_7',['ADDON_IMG_METERING_MODE',['../group__cpp__kodi__addon__imagedecoder___defs___a_d_d_o_n___i_m_g___m_e_t_e_r_i_n_g___m_o_d_e.html#ga173a678fbcc719177e74cbc17c0e66b5',1,'imagedecoder.h']]],
+  ['addon_5fimg_5forientation_8',['ADDON_IMG_ORIENTATION',['../group__cpp__kodi__addon__imagedecoder___defs___a_d_d_o_n___i_m_g___o_r_i_e_n_t_a_t_i_o_n.html#ga68b51980b04c71807e2777eb3384b614',1,'imagedecoder.h']]],
+  ['addon_5flog_9',['ADDON_LOG',['../group__cpp__kodi___defs___a_d_d_o_n___l_o_g.html#gab25f5b5fe3de63aeef3b64a7f0bbcc6c',1,'addon_base.h']]],
+  ['addon_5fstatus_10',['ADDON_STATUS',['../group__cpp__kodi__addon__addonbase___defs___a_d_d_o_n___s_t_a_t_u_s.html#ga335347495ed00620451a69cfe3494502',1,'addon_base.h']]],
+  ['addon_5ftype_11',['ADDON_TYPE',['../group__cpp__kodi__addon__addonbase___defs___a_d_d_o_n___t_y_p_e.html#gada0b4c3c9f9c168e5e1c27145ec72357',1,'versions.h']]],
+  ['addonguiinputtype_12',['AddonGUIInputType',['../group__cpp__kodi__gui__windows__controls___c_edit___defs.html#ga65e94c0b771b91d3c1f0948113ee838a',1,'edit.h']]],
+  ['addonguispincontroltype_13',['AddonGUISpinControlType',['../group__cpp__kodi__gui__windows__controls___c_spin.html#gaa4d6f1679508cd43d05a49afbb340856',1,'kodi::gui::controls']]],
+  ['adjustrefreshratestatus_14',['AdjustRefreshRateStatus',['../group__cpp__kodi__gui__general.html#ga23bfdcd5513588f82b7b21875b83c2ad',1,'general.h']]],
+  ['audiodecoder_5fread_5freturn_15',['AUDIODECODER_READ_RETURN',['../group__cpp__kodi__addon__audiodecoder___defs___a_u_d_i_o_d_e_c_o_d_e_r___r_e_a_d___r_e_t_u_r_n.html#ga28ba41518c755227a066350a3de8853c',1,'audiodecoder.h']]],
+  ['audioenginechannel_16',['AudioEngineChannel',['../group__cpp__kodi__audioengine___defs___audio_engine_channel.html#ga61a3226eaf763fd899a00f4d7cfdda4a',1,'audio_engine.h']]],
+  ['audioenginedataformat_17',['AudioEngineDataFormat',['../group__cpp__kodi__audioengine___defs___audio_engine_data_format.html#gaa5510e87db1b47c1aa7823fae4950639',1,'audio_engine.h']]],
+  ['audioenginestreamoptions_18',['AudioEngineStreamOptions',['../group__cpp__kodi__audioengine___defs___audio_engine_stream_options.html#ga103e605fdf8113e6c00087e3e58ac00b',1,'audio_engine.h']]]
+];

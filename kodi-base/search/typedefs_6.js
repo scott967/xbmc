@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['factory_0',['Factory',['../df/d66/class_c_nfs_context_pool.html#a94d56a6db94afceab15575b0acd400e2',1,'CNfsContextPool::Factory'],['../df/d87/class_c_smb_context_pool.html#a8ce66a95ae71626223aeba45c561e3c2',1,'CSmbContextPool::Factory']]],
+  ['fbo_5fscale_1',['fbo_scale',['../d9/dd3/addons_2kodi-dev-kit_2include_2kodi_2c-api_2addon-instance_2_shader_preset_8h.html#a0b13ebf94bc196fcc71fe152a498c325',1,'shaderpreset.h']]],
+  ['fbo_5fscale_5faxis_2',['fbo_scale_axis',['../d9/dd3/addons_2kodi-dev-kit_2include_2kodi_2c-api_2addon-instance_2_shader_preset_8h.html#a6146c905f65f218e3d0fc6bd0c14c2be',1,'shaderpreset.h']]],
+  ['featuremap_3',['FeatureMap',['../d0/d2f/namespace_p_e_r_i_p_h_e_r_a_l_s.html#ab6c33996ed441ef6fc5753b5438296ba',1,'PERIPHERALS']]],
+  ['featurename_4',['FeatureName',['../d1/d5a/namespace_k_o_d_i_1_1_j_o_y_s_t_i_c_k.html#abd2b7b2cb1b87063967a5c77afe62b87',1,'KODI::JOYSTICK']]],
+  ['featureptr_5',['FeaturePtr',['../d1/d5a/namespace_k_o_d_i_1_1_j_o_y_s_t_i_c_k.html#a5ba85221db3d4de6c4aa3f33bddaff49',1,'KODI::JOYSTICK']]],
+  ['fetch_6',['Fetch',['../d4/d66/class_k_o_d_i_1_1_p_l_a_y_l_i_s_t_1_1_c_smart_feed.html#affb1655c2c36c81047bccf56079aa1fc',1,'KODI::PLAYLIST::CSmartFeed::Fetch'],['../d4/ddb/class_c_smart_feed.html#affb1655c2c36c81047bccf56079aa1fc',1,'CSmartFeed::Fetch']]],
+  ['fieldlist_7',['FieldList',['../d5/d72/_database_utils_8h.html#a8c3409e0c547722555dced28ab5c4a2b',1,'DatabaseUtils.h']]],
+  ['fields_8',['Fields',['../d6/d8d/namespacedbiplus.html#ae542a812cb8547febe21d73ef79590b1',1,'dbiplus::Fields'],['../d5/d72/_database_utils_8h.html#ad3b6cb0b3b298814b792612616996974',1,'Fields:&#160;DatabaseUtils.h']]],
+  ['file_9',['file',['../d5/da2/addons_2kodi-dev-kit_2include_2kodi_2c-api_2addon-instance_2_audio_decoder_8h.html#aac7728e0ef7caeb247a167ca7d626b38',1,'file:&#160;audiodecoder.h'],['../d7/d44/kodi-dev-kit_2include_2kodi_2c-api_2addon-instance_2_image_decoder_8h.html#ae01a832d4e3d7bc291b78455b43a1401',1,'file:&#160;imagedecoder.h']]],
+  ['filecache_10',['filecache',['../d5/da2/addons_2kodi-dev-kit_2include_2kodi_2c-api_2addon-instance_2_audio_decoder_8h.html#a3121fe8234a3adabf8f14eae5e88165f',1,'audiodecoder.h']]],
+  ['filepropertytypes_11',['FilePropertyTypes',['../dd/d76/group__cpp__kodi__vfs___defs___file_property_types.html#gae4849db32c89283ead99e896edd41d21',1,'filesystem.h']]],
+  ['finder_12',['Finder',['../d7/d3a/class_x_f_i_l_e_1_1_c_s_m_b_zeroconf_servers.html#a556ee0d79530c8bffe7170abd0b1ad9b',1,'XFILE::CSMBZeroconfServers']]],
+  ['flags_13',['Flags',['../db/d96/_win32_exception_8cpp.html#a13389608a8b11d98ae50a6ce2582b5cc',1,'Win32Exception.cpp']]],
+  ['format_14',['format',['../d5/da2/addons_2kodi-dev-kit_2include_2kodi_2c-api_2addon-instance_2_audio_decoder_8h.html#ac53d22cabe81239ea92b8103ca392a96',1,'format:&#160;audiodecoder.h'],['../d7/d44/kodi-dev-kit_2include_2kodi_2c-api_2addon-instance_2_image_decoder_8h.html#a44f365db96468b52f32141d418acb604',1,'format:&#160;imagedecoder.h']]],
+  ['fpos64_5ft_15',['fpos64_t',['../d0/dd9/win32_2_platform_defs_8h.html#a09d0950cb96ae7f9410887f802b221e8',1,'PlatformDefs.h']]],
+  ['frametime_16',['FrameTime',['../d3/d51/class_c_scroll_info.html#a7e4add4ea80a5a66530e18ca155cca63',1,'CScrollInfo']]],
+  ['free_17',['Free',['../d3/d87/class_c_smb_context.html#a8901d596acfa8e94613d3dd5cb2f598b',1,'CSmbContext']]],
+  ['ft_5fbitmapglyph_18',['FT_BitmapGlyph',['../d7/d85/_g_u_i_font_t_t_f_8h.html#aa6ef094e0e1b9b21ef15c47d07f6acef',1,'GUIFontTTF.h']]],
+  ['ft_5fface_19',['FT_Face',['../d7/d85/_g_u_i_font_t_t_f_8h.html#a7eba045ee20968354fa1bff0f69740fa',1,'GUIFontTTF.h']]],
+  ['ft_5fglyphslot_20',['FT_GlyphSlot',['../d7/d85/_g_u_i_font_t_t_f_8h.html#a768daa0d9c3fa499e6c37034ee9f2ca3',1,'GUIFontTTF.h']]],
+  ['ft_5flibrary_21',['FT_Library',['../d7/d85/_g_u_i_font_t_t_f_8h.html#a92857f8bf079b7b9ef5d3ce74cf89ef5',1,'GUIFontTTF.h']]],
+  ['ft_5fstroker_22',['FT_Stroker',['../d7/d85/_g_u_i_font_t_t_f_8h.html#a941511bb71d2c52dbe46304b92c3e608',1,'GUIFontTTF.h']]]
+];

@@ -1,0 +1,48 @@
+var _d_v_d_video_codec_web_codecs_bridge_8h =
+[
+    [ "WebCodecsFrameInfo", "df/d5d/struct_web_codecs_frame_info.html", "df/d5d/struct_web_codecs_frame_info" ],
+    [ "WebCodecsSharedState", "dd/de1/struct_web_codecs_shared_state.html", "dd/de1/struct_web_codecs_shared_state" ],
+    [ "WebCodecsCopyResult", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a2ded280a5241e5986f6614b010608ecf", [
+      [ "WEBCODECS_COPY_OK", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a2ded280a5241e5986f6614b010608ecfa841ff7fc29e1b2f710d526fca9d62c6b", null ],
+      [ "WEBCODECS_COPY_FAILED", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a2ded280a5241e5986f6614b010608ecfa90957b95ffe920be5695c3e66d7375b5", null ],
+      [ "WEBCODECS_COPY_DST_TOO_SMALL", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a2ded280a5241e5986f6614b010608ecfa5d95d6e82659501f7c006f9d9af234ab", null ],
+      [ "WEBCODECS_COPY_NO_FRAME", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a2ded280a5241e5986f6614b010608ecfa9a8746761ea837537ba8a93003bb633b", null ]
+    ] ],
+    [ "WebCodecsPixelFormat", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eb", [
+      [ "WEBCODECS_PIXFMT_UNKNOWN", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba99f3c7e9ad9887b68abbfe0b1fd441ab", null ],
+      [ "WEBCODECS_PIXFMT_I420", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646ebabbc3e898b75f733a87f1c230d7f9fb40", null ],
+      [ "WEBCODECS_PIXFMT_I420P10", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba6c87fbb06bae263fbca1c5ec965d287d", null ],
+      [ "WEBCODECS_PIXFMT_I420P12", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba8be7d9835a6868d5622690761c487a2e", null ],
+      [ "WEBCODECS_PIXFMT_I420A", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba6e9c072bef79519bcb4d058fedb26067", null ],
+      [ "WEBCODECS_PIXFMT_I420AP10", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba3aa705ea5ddcbba8f6d58b4e16e84d51", null ],
+      [ "WEBCODECS_PIXFMT_I420AP12", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646ebafab2484e06f1e401cee7bf563bfefa33", null ],
+      [ "WEBCODECS_PIXFMT_I422", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646ebacef76b007d84e1782322380968192d14", null ],
+      [ "WEBCODECS_PIXFMT_I422P10", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba86573ced25ecc5a8e86840aa165db38a", null ],
+      [ "WEBCODECS_PIXFMT_I422P12", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646ebae78d120845ba13abcd98d1f6eeba2bee", null ],
+      [ "WEBCODECS_PIXFMT_I422A", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646ebae570ca0c7991015c46686cc23c85fee7", null ],
+      [ "WEBCODECS_PIXFMT_I422AP10", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba394702e86e214944bc00cf86203c47b6", null ],
+      [ "WEBCODECS_PIXFMT_I422AP12", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba3ed03e076dafcd4a526e86da46bb4cc5", null ],
+      [ "WEBCODECS_PIXFMT_I444", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646ebabd129bccaeee420a7da00867c25df29b", null ],
+      [ "WEBCODECS_PIXFMT_I444P10", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba9531fc95f082d657552d091384bbfb88", null ],
+      [ "WEBCODECS_PIXFMT_I444P12", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba9093386ccc1057fd7673532386fe04f0", null ],
+      [ "WEBCODECS_PIXFMT_I444A", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646ebafb1bdf8006bbfed8245e9015ef53179e", null ],
+      [ "WEBCODECS_PIXFMT_I444AP10", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646ebac7a2d1248ab4cad311d1f776bf43881b", null ],
+      [ "WEBCODECS_PIXFMT_I444AP12", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba67f6f4b4517bf05b26b6f86fe1313eaf", null ],
+      [ "WEBCODECS_PIXFMT_NV12", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba617a3b0bc6c6b35a25f514008ae7434d", null ],
+      [ "WEBCODECS_PIXFMT_RGBA", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646ebae644d0582df75e84ab990728e76691a2", null ],
+      [ "WEBCODECS_PIXFMT_RGBX", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba6cbe9a28f89502311c13c0bf9b829cf5", null ],
+      [ "WEBCODECS_PIXFMT_BGRA", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646eba4bd2833d8d76d590374667d7fc321407", null ],
+      [ "WEBCODECS_PIXFMT_BGRX", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646ebafde0517956be3ad91767b71a4d9025af", null ],
+      [ "WEBCODECS_PIXFMT_OPAQUE", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a901ea677303504409341e6e8ba9646ebaf82f4e5df311cbe55cb74a96721f641e", null ]
+    ] ],
+    [ "webcodecs_copy_frame", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a98cf6be18a5e826092179c97a2efd7bf", null ],
+    [ "webcodecs_create_decoder", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#abbca87a617b25ee8faa28adcb5171fe9", null ],
+    [ "webcodecs_destroy_decoder", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a87b5d7c609806bd223eb0e59e4b066b2", null ],
+    [ "webcodecs_probe_texture_upload", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a1d7e8cf9d9f97b9d256d53c2ad33da76", null ],
+    [ "webcodecs_push_packet", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#ad4597ffd746bea7dddb1b077140b7b43", null ],
+    [ "webcodecs_read_stats", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a84fe397e7c6c10ca25b27da45d7d9052", null ],
+    [ "webcodecs_release_frame", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a4f248a6e154d5fc4281be9229408c6e0", null ],
+    [ "webcodecs_reset_decoder", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a5ba90ba68e008bae3c26063fac177ab3", null ],
+    [ "webcodecs_take_error", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#ab9ba89ce063c528e1710be2ea883cb10", null ],
+    [ "webcodecs_upload_frame", "d8/dcd/_d_v_d_video_codec_web_codecs_bridge_8h.html#a70a2e4b78cee5d68e5be04347dd70afd", null ]
+];

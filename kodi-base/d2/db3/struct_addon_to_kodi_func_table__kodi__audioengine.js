@@ -1,0 +1,28 @@
+var struct_addon_to_kodi_func_table__kodi__audioengine =
+[
+    [ "aestream_add_data", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a2b8b6100b835bf5356c247e08078ca34", null ],
+    [ "aestream_drain", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a9c93fa3e04d99389b82d3ea187ed6f3d", null ],
+    [ "aestream_flush", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a8a726af96a421b6d6fdaa7c96c24abc1", null ],
+    [ "aestream_get_amplification", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a5bb4671c479b2cf9daa8d6bd6c67f42c", null ],
+    [ "aestream_get_cache_time", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a6de182fcfb6c42a84ce540c943ff7e41", null ],
+    [ "aestream_get_cache_total", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a17d6c26864aac57af3bf87a5f8a5421a", null ],
+    [ "aestream_get_channel_count", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#aa63cafe900224f84c1c7e5eb70643276", null ],
+    [ "aestream_get_data_format", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a2fc33ea4d9dac6f588a4542e530ffdf8", null ],
+    [ "aestream_get_delay", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#ae57964119447351f5fca487a376e0784", null ],
+    [ "aestream_get_frame_size", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#aa09cd9b9ca192e150bbfc91242b91e5d", null ],
+    [ "aestream_get_resample_ratio", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a5b33a4e47f664af418577a3d8d1309d8", null ],
+    [ "aestream_get_sample_rate", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a00361d87c82d826ac5d6be474150712c", null ],
+    [ "aestream_get_space", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#ac6a2dfb794022ef651a01b727261d7d4", null ],
+    [ "aestream_get_volume", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a63114cae8463cd6db3ce9b9f8b881310", null ],
+    [ "aestream_is_buffering", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a0af5fb12697b3bbf12a2db05d50a4a42", null ],
+    [ "aestream_is_drained", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#aa519904f7667a2aec83715b98e77c937", null ],
+    [ "aestream_is_draining", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#aa18da6e6a33d981e61f4c0e61e17dd36", null ],
+    [ "aestream_pause", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#ad320d9d71a3c541764510d1ea1f1425c", null ],
+    [ "aestream_resume", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a1d94de54e4434adcc9796e65ecbf6d82", null ],
+    [ "aestream_set_amplification", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#acd2766df5bcef23d144bd39868b54a99", null ],
+    [ "aestream_set_resample_ratio", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#afb36340de5639e66afc661bf3ce6d19a", null ],
+    [ "aestream_set_volume", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#aafb1cef281d5ed81b46b081093addf34", null ],
+    [ "free_stream", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a12078729362dbbb240fce7792dcbeee4", null ],
+    [ "get_current_sink_format", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a1da71d7d46d4ab941eec5d97f064bcda", null ],
+    [ "make_stream", "d2/db3/struct_addon_to_kodi_func_table__kodi__audioengine.html#a883b1847230d1a5b96a4c8e6b3314ba3", null ]
+];

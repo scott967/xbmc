@@ -1,0 +1,25 @@
+var class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream =
+[
+    [ "DeltaPair", "d9/d7d/struct_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream_1_1_delta_pair.html", "d9/d7d/struct_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream_1_1_delta_pair" ],
+    [ "MemoryFrame", "de/d72/struct_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream_1_1_memory_frame.html", "de/d72/struct_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream_1_1_memory_frame" ],
+    [ "DeltaPairVector", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#aba3f61b9c1232a3b9fd7363c281b387d", null ],
+    [ "CDeltaPairMemoryStream", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#ab724640abe6f6d8590c4337bb7fd1508", null ],
+    [ "~CDeltaPairMemoryStream", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#a07906686e528b743b6d7d22073be4c63", null ],
+    [ "AdvanceFrames", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#a618e23e4c9b28896fa736d18ae4cb471", null ],
+    [ "CullPastFrames", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#aa1f79b5783a0e8a5975a75265e962d28", null ],
+    [ "FutureFramesAvailable", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#a48a95336387c46269b2263d31ae5d3f9", null ],
+    [ "GetDiscStateID", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#a50794dd29231e0687e5a383c17023c97", null ],
+    [ "PastFramesAvailable", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#a7bccd28946d0834b7a10ac45dcd6796f", null ],
+    [ "Reset", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#a436b1cd9ee453bd274fb0648e62a36e0", null ],
+    [ "RewindFrames", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#ad5b1726c1b3fcc7d5e6b4bd875ddbb55", null ],
+    [ "SetMaxFrameCount", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#aef2a84ef7a7af1c2499ca0692121f981", null ],
+    [ "SubmitFrame", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#ab4f8dd7fddcb22297d3437a363596186", null ],
+    [ "SubmitFrame", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#aa3feab6e219bd29920c7f6bb1a89c087", null ],
+    [ "SubmitFrame", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#afb50dd6835e638085c96d87513044f3e", null ],
+    [ "SubmitFrameInternal", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#ab727a7fd857e587a04108a46dffe79da", null ],
+    [ "m_advanceBuffer", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#a773d48578b0f1a5dfa546695a29c87d5", null ],
+    [ "m_currentDiscStateId", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#a5b7e62111fbff802901886f1bbc59e76", null ],
+    [ "m_nextDiscStateId", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#af8fd2cd0f9a6a439161868fd9dc502ac", null ],
+    [ "m_nextFrameHistory", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#aa184527c6a85e45b46c167b6008fd8c5", null ],
+    [ "m_rewindBuffer", "d4/d2e/class_k_o_d_i_1_1_r_e_t_r_o_1_1_c_delta_pair_memory_stream.html#a100e0b9bd1e6b126db5f9f52df71e495", null ]
+];

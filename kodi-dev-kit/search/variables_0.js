@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['abs_5fpointer_0',['abs_pointer',['../group__cpp__kodi__addon__game___defs___input_types.html#a35c89720a38396a2ecedac92ea7946cb',1,'game_input_event::[union].__unnamed0__']]],
+  ['abs_5fpointers_1',['abs_pointers',['../group__cpp__kodi__addon__game___defs___input_types___game_controller_layout.html#a6333e3dc14e22c85f5925c6d40372fc7',1,'kodi::addon::GameControllerLayout']]],
+  ['accel_5fx_2',['accel_x',['../group__cpp__kodi__addon__game___defs___input_types.html#a7afe3a6c26cdd445178cd83179491e40',1,'game_motion_event']]],
+  ['accel_5fy_3',['accel_y',['../group__cpp__kodi__addon__game___defs___input_types.html#ad8d3e4986ab0b0e7a17c77972b2d29e5',1,'game_motion_event']]],
+  ['accel_5fz_4',['accel_z',['../group__cpp__kodi__addon__game___defs___input_types.html#ab0ba2b834f44f31e60538b2f2dc01b40',1,'game_motion_event']]],
+  ['accelerometer_5',['accelerometer',['../group__cpp__kodi__addon__game___defs___input_types.html#aa4b293b75b6bcd8c3f2d22b8e2103aaf',1,'game_input_event::[union].__unnamed0__']]],
+  ['accelerometers_6',['accelerometers',['../group__cpp__kodi__addon__game___defs___input_types___game_controller_layout.html#a1ea5f9074b1ba487c19630d52af5a620',1,'kodi::addon::GameControllerLayout']]],
+  ['accepted_5fdevices_7',['accepted_devices',['../group__cpp__kodi__addon__game___defs___input_types.html#aeec0d8401f6e848595a61be23615b78a',1,'game_input_port']]],
+  ['accesstime_8',['accessTime',['../struct_s_t_a_t___s_t_r_u_c_t_u_r_e.html#a62c762dad4517d966e7dda92c962d537',1,'STAT_STRUCTURE']]],
+  ['achievement_5fcount_9',['achievement_count',['../group__cpp__kodi__addon__game___defs___retro_achievements_types.html#acd8d996bd31a2cd4dadd196e7313455c',1,'game_rc_game_loaded::achievement_count'],['../group__cpp__kodi__addon__game___defs___retro_achievements_types.html#acd8d996bd31a2cd4dadd196e7313455c',1,'game_rc_achievement_sets::achievement_count']]],
+  ['achievement_5fid_10',['achievement_id',['../group__cpp__kodi__addon__game___defs___retro_achievements_types.html#a8d792b50eaa00d05687eaa586ee743b5',1,'game_rc_achievement_details']]],
+  ['achievements_11',['achievements',['../group__cpp__kodi__addon__game___defs___retro_achievements_types.html#a0da0873ce2489cc9e186ce529fabceca',1,'game_rc_game_loaded::achievements'],['../group__cpp__kodi__addon__game___defs___retro_achievements_types.html#abd52a0e1c01455242796b53f4e5c2c38',1,'game_rc_achievement_sets::achievements']]],
+  ['addon_5fpath_12',['addon_path',['../struct_addon_props___peripheral.html#a74f7156d25d6dcf0731792974f88ebaf',1,'AddonProps_Peripheral::addon_path'],['../struct_addon_props___shader_preset.html#a74f7156d25d6dcf0731792974f88ebaf',1,'AddonProps_ShaderPreset::addon_path']]],
+  ['alias_13',['alias',['../structvideo__shader__pass.html#a9027b352db4085a0122952932d065705',1,'video_shader_pass']]],
+  ['analog_5fbutton_14',['analog_button',['../group__cpp__kodi__addon__game___defs___input_types.html#af401ad57ff8311a4e49d1e351c39191e',1,'game_input_event::[union].__unnamed0__']]],
+  ['analog_5fbuttons_15',['analog_buttons',['../group__cpp__kodi__addon__game___defs___input_types___game_controller_layout.html#a04e82e2bb65f680df115308821b4940b',1,'kodi::addon::GameControllerLayout']]],
+  ['analog_5fstick_16',['analog_stick',['../group__cpp__kodi__addon__game___defs___input_types.html#aa3ae1e7eb98d32495b8880b99a8c4bd7',1,'game_input_event::[union].__unnamed0__']]],
+  ['analog_5fsticks_17',['analog_sticks',['../group__cpp__kodi__addon__game___defs___input_types___game_controller_layout.html#ab6597eba0e86cb9924c6e75d9c1a53af',1,'kodi::addon::GameControllerLayout']]],
+  ['audio_18',['audio',['../group__cpp__kodi__addon__game___defs___stream_types.html#afe2756b108cf2ca496db2858af14e2d0',1,'game_stream_properties::[union].__unnamed0__::audio'],['../group__cpp__kodi__addon__game___defs___stream_types.html#ab9980b32a4feedd2ff4f84ab5bb6c762',1,'game_stream_packet::[union].__unnamed0__::audio']]],
+  ['autoconnect_19',['autoconnect',['../group__cpp__kodi__addon__game___defs___input_types.html#a9ec78319c4910082cd06445737f01494',1,'game_input_port']]],
+  ['available_5fports_20',['available_ports',['../group__cpp__kodi__addon__game___defs___input_types.html#a8ad5288622b958b88763048a4d697f98',1,'game_input_device']]],
+  ['axis_21',['axis',['../group__cpp__kodi__addon__game___defs___input_types.html#aef1a7ca5a03bdad421b72b1eaff22486',1,'game_input_event::[union].__unnamed0__']]],
+  ['axis_5fcount_22',['axis_count',['../struct_j_o_y_s_t_i_c_k___i_n_f_o.html#a6c9f3c39fbcd95dfbdbfd4febefafb63',1,'JOYSTICK_INFO']]]
+];

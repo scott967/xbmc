@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['makelegalfilename_0',['MakeLegalFileName',['../group__cpp__kodi__vfs___general.html#ga7db1c580667b1f577e58ea995683e35f',1,'kodi::vfs']]],
+  ['makelegalfilename_1',['makeLegalFilename',['../group__python__xbmcvfs.html#gac40e0ecd5b1aa66a90c5c0918cd40491',1,'ModuleXbmcvfs.h']]],
+  ['makelegalpath_2',['MakeLegalPath',['../group__cpp__kodi__vfs___general.html#ga46c5f86467ae22b64b00da88fe47fd56',1,'kodi::vfs']]],
+  ['makesafestring_3',['MakeSafeString',['../group__cpp__kodi__tools___string_utils___edit_control.html#ga69bf3d40a1e2dc4dfb03e7103e339bc3',1,'kodi::tools::StringUtils']]],
+  ['makesafeurl_4',['MakeSafeUrl',['../group__cpp__kodi__tools___string_utils___edit_control.html#gab548ac83223c4ffdab739a60a363b980',1,'kodi::tools::StringUtils']]],
+  ['mapfeatures_5',['MapFeatures',['../group__cpp__kodi__addon__peripheral__joystick_op.html#ga43cb256eb7abc19327502f4e403954ef',1,'kodi::addon::CInstancePeripheral']]],
+  ['markdirtyregion_6',['MarkDirtyRegion',['../group__cpp__kodi__gui__windows__window.html#ga60ef98c2dd24a36ab0748d21888f10b6',1,'kodi::gui::CWindow']]],
+  ['markfinished_7',['MarkFinished',['../group__cpp__kodi__gui__dialogs___c_extended_progress.html#ga40af1bcedea1f61fde8cd5e70e416473',1,'kodi::gui::dialogs::CExtendedProgress']]],
+  ['mid_8',['Mid',['../group__cpp__kodi__tools___string_utils___edit_control.html#gabc6fa8f252272933a06a365d59e7d7d3',1,'kodi::tools::StringUtils']]],
+  ['millisleft_9',['MillisLeft',['../group__cpp__kodi__tools___c_end_time.html#ga4ed5bd7916f715bfcb626595556d958a',1,'kodi::tools::CEndTime']]],
+  ['mkdir_10',['mkdir',['../group__python__xbmcvfs.html#ga07a90f3afa1401bd289deb4be40c2489',1,'ModuleXbmcvfs.h']]],
+  ['mkdirs_11',['mkdirs',['../group__python__xbmcvfs.html#gaf0a772cd125d92abecaf2da7482aa16d',1,'ModuleXbmcvfs.h']]],
+  ['motorcount_12',['MotorCount',['../group__cpp__kodi__addon__peripheral___defs___joystick___joystick.html#gaf0412c5dbe30440c790d6c471d712422',1,'kodi::addon::Joystick']]],
+  ['motorstate_13',['MotorState',['../group__cpp__kodi__addon__peripheral___defs___peripheral___peripheral_event.html#ga613663b4e0762834fc6c494edced2f62',1,'kodi::addon::PeripheralEvent']]],
+  ['mouseindex_14',['MouseIndex',['../group__cpp__kodi__addon__peripheral___defs___joystick___driver_primitive.html#gacdc49e44608a3afffc0156aedb206cb4',1,'kodi::addon::DriverPrimitive']]],
+  ['multiselect_15',['multiselect',['../group__python___dialog.html#ga30fb89d8f6bfa31e2b2eace4d4bd16fa',1,'XBMCAddon::xbmcgui::Dialog']]]
+];

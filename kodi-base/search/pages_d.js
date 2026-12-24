@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['edit_20control_0',['Edit control',['../d1/dd3/skin__edit_control.html',1,'skin_controls']]],
+  ['elements_20to_20the_20system_20s_20controller_1',['5. Mapping driver elements to the system&apos;s controller',['../da/da9/group__cpp__kodi__addon__peripheral___docs___lifetime___driver_elements.html#autotoc_md31',1,'']]],
+  ['else_2',['3.3.1. if else',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1234',1,'']]],
+  ['engine_20changes_3',['Skinning engine changes',['../d3/d28/skinning_revisions.html',1,'revisions']]],
+  ['engine_20v12_4',['Skinning engine v12',['../d7/da4/skinning_v12.html',1,'skinning_revisions']]],
+  ['engine_20v13_5',['Skinning engine v13',['../dc/d54/skinning_v13.html',1,'skinning_revisions']]],
+  ['engine_20v14_6',['Skinning engine v14',['../d7/d83/skinning_v14.html',1,'skinning_revisions']]],
+  ['engine_20v15_7',['Skinning engine v15',['../d7/d9c/skinning_v15.html',1,'skinning_revisions']]],
+  ['engine_20v16_8',['Skinning engine v16',['../da/da6/skinning_v16.html',1,'skinning_revisions']]],
+  ['engine_20v17_9',['Skinning engine v17',['../de/d7c/skinning_v17.html',1,'skinning_revisions']]],
+  ['engine_20v18_10',['Skinning engine v18',['../d4/d72/skinning_v18.html',1,'skinning_revisions']]],
+  ['engine_20v19_11',['Skinning engine v19',['../d6/d64/skinning_v19.html',1,'skinning_revisions']]],
+  ['engine_20v20_12',['Skinning engine v20',['../da/d4f/skinning_v20.html',1,'skinning_revisions']]],
+  ['engine_20v21_13',['Skinning engine v21',['../df/d51/skinning_v21.html',1,'skinning_revisions']]],
+  ['engine_20v22_14',['Skinning engine v22',['../d5/ddc/skinning_v22.html',1,'skinning_revisions']]],
+  ['engine_20v23_15',['Skinning engine v23',['../d8/d22/skinning_v23.html',1,'skinning_revisions']]],
+  ['enums_16',['8.3. Enums',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1259',1,'']]],
+  ['enums_17',['Hat enums',['../df/d17/group__cpp__kodi__addon__peripheral___docs___controller_input___joystick_driver_fuckery.html#autotoc_md20',1,'']]],
+  ['epggrid_20control_18',['EPGGrid control',['../dc/d06/_e_p_g_grid_control.html',1,'skin_controls']]],
+  ['events_19',['events',['../d9/dea/group__cpp__kodi__addon__peripheral___docs___lifetime___receiving.html#autotoc_md28',1,'2. Receiving joystick events'],['../d3/d96/group__cpp__kodi__addon__peripheral___docs___lifetime___events.html#autotoc_md29',1,'3. Handling events']]],
+  ['example_20',['Example',['../d0/d29/_game__control.html#Game_Control_sect1',1,'Example'],['../da/d5a/_game__controller.html#Game_Controller_sect1',1,'Example'],['../d9/dea/_game__controller__list.html#Game_Controller_List_sect1',1,'Example'],['../dc/df7/skin__button_control.html#skin_Button_control_sect1',1,'Example'],['../dc/d8c/_color_button_control.html#Color_button_control_sect1',1,'Example'],['../d6/d5c/_group__control.html#Group_Control_sect1',1,'Example'],['../d1/dd3/skin__edit_control.html#skin_Edit_control_sect1',1,'Example'],['../d2/dd7/_fade__label__control.html#Fade_Label_Control_sect1',1,'Example'],['../d9/d53/_image__control.html#Image_Control_sect1',1,'Example'],['../de/d35/_label__control.html#Label_Control_sect1',1,'Example'],['../d7/d75/_list__container.html#List_Container_sect1',1,'Example'],['../d9/dbd/_group__list__control.html#Group_List_Control_sect1',1,'Example'],['../dc/d20/_mover__control.html#Mover_Control_sect1',1,'Example'],['../db/d1b/_multi_image__control.html#MultiImage_Control_sect1',1,'Example'],['../d8/d76/_panel__container.html#Panel_Container_sect1',1,'Example'],['../df/d47/_progress__control.html#Progress_Control_sect1',1,'Example'],['../d8/d26/_radio_button_control.html#Radio_button_control_sect1',1,'Example'],['../d4/dcd/_ranges__control.html#Ranges_Control_sect1',1,'Example'],['../d4/d1e/_addon__rendering_control.html#Addon_Rendering_control_sect1',1,'Example'],['../dd/d53/_resize__control.html#Resize_Control_sect1',1,'Example'],['../d0/d3d/_scroll__bar__control.html#Scroll_Bar_Control_sect',1,'Example'],['../d5/dec/_settings__slider__control.html#Settings_Slider_Control_sect1',1,'Example'],['../d9/dd3/_slider__control.html#Slider_Control_sect1',1,'Example'],['../dd/d4f/_spin__control.html#Spin_Control_sect1',1,'Example'],['../d9/da3/_settings__spin__control.html#Settings_Spin_Control_sect1',1,'Example'],['../dc/d90/_text__box.html#Text_Box_sect1',1,'Example'],['../d1/da9/skin__toggle_button_control.html#skin_Toggle_button_control_sect1',1,'Example'],['../df/d07/_video__control.html#Video_Control_sect1',1,'Example'],['../de/d14/_visualisation__control.html#Visualisation_Control_sect1',1,'Example'],['../d1/d1c/_wrap__list__container.html#Wrap_List_Container_sect1',1,'Example'],['../dc/d06/_e_p_g_grid_control.html#EPGGrid_control_sect1',1,'Example']]],
+  ['examples_21',['Examples',['../d4/d8c/_skin__timers.html#Skin_Timers_sect2',1,'Examples'],['../d8/d98/_skin__maps.html#Skin_Maps_sect3',1,'Examples']]],
+  ['exceptions_20to_20the_20formatting_20rules_20for_20better_20readability_22',['3.7. Exceptions to the Formatting Rules For Better Readability',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1240',1,'']]]
+];

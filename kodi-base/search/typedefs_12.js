@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['ratingmap_0',['RatingMap',['../d9/d95/_video_info_tag_8h.html#aaabc01b26ac2f88d0c1a65cb14b609fa',1,'VideoInfoTag.h']]],
+  ['raw_5fread_5finfo_1',['RAW_READ_INFO',['../df/d43/my__ntddcdrm_8h.html#a408ea170f90240e986c998915a819968',1,'my_ntddcdrm.h']]],
+  ['rcontrols_2',['rControls',['../dc/d82/class_c_g_u_i_control_group.html#abc0c2aa8799c6faa51576eaea76defef',1,'CGUIControlGroup']]],
+  ['readytodispose_3',['ReadyToDispose',['../dc/d64/_video_buffer_8h.html#a1619f40b72b29d0a3dd9877e212d8762',1,'ReadyToDispose:&#160;VideoBuffer.h'],['../d8/d70/namespace_v_a_a_p_i.html#adcf9debb602e9f45b001fc3c8557f396',1,'VAAPI::ReadyToDispose']]],
+  ['record_5fprop_4',['record_prop',['../d6/d8d/namespacedbiplus.html#a4edf5f9694b991571f01dfdfe5e98e0b',1,'dbiplus']]],
+  ['recordings_5',['Recordings',['../d3/daf/namespace_p_v_r_1_1_g_u_i.html#af94b87ea7f73743a93eb46cf729e9ba0',1,'PVR::GUI']]],
+  ['regexpcache_6',['RegExpCache',['../de/d76/namespace_k_o_d_i_1_1_r_e_g_e_x_p.html#aebc31110eae267a19bc75ba52928aaf2',1,'KODI::REGEXP']]],
+  ['registrationidentifiertype_7',['RegistrationIdentifierType',['../dd/dc7/namespace_k_o_d_i.html#a472b6bfc8d8141bf8970a64e1877d60d',1,'KODI']]],
+  ['registrytypes_8',['RegistryTypes',['../dc/dc3/_test_sub_tag_registry_types_8cpp.html#a7a4068ce1fc9d63efdf4b3a0b023814b',1,'RegistryTypes:&#160;TestSubTagRegistryTypes.cpp'],['../d7/d4e/_test_sub_tags_collection_8cpp.html#a65f51010cd5189b681095e11a1102567',1,'RegistryTypes:&#160;TestSubTagsCollection.cpp']]],
+  ['relative_5fpointer_5fdirection_9',['RELATIVE_POINTER_DIRECTION',['../d1/d5a/namespace_k_o_d_i_1_1_j_o_y_s_t_i_c_k.html#ab0cb541ff594c0e984bfbcbc96635c4a',1,'KODI::JOYSTICK']]],
+  ['removehandler_10',['RemoveHandler',['../d3/da0/class_k_o_d_i_1_1_w_i_n_d_o_w_i_n_g_1_1_w_a_y_l_a_n_d_1_1_c_registry.html#a67de8dec2dce026e9272bc9d4b73d426',1,'KODI::WINDOWING::WAYLAND::CRegistry']]],
+  ['renderbufferpoolptr_11',['RenderBufferPoolPtr',['../df/dcc/namespace_k_o_d_i_1_1_r_e_t_r_o.html#ade4340238e0a2186a91d8cda00594b9e',1,'KODI::RETRO']]],
+  ['renderbufferpoolvector_12',['RenderBufferPoolVector',['../df/dcc/namespace_k_o_d_i_1_1_r_e_t_r_o.html#ac84dbfc18ed150cfbd00f7824b48d71d',1,'KODI::RETRO']]],
+  ['repositorydirlist_13',['RepositoryDirList',['../d8/d83/namespace_a_d_d_o_n.html#a7ec406258596bf44bbc764432cc190c8',1,'ADDON']]],
+  ['repositoryptr_14',['RepositoryPtr',['../d8/d83/namespace_a_d_d_o_n.html#a258eca750eb9ec3f21e7d0367654ac89',1,'ADDON']]],
+  ['request_15',['Request',['../d4/de7/class_u_p_n_p_1_1_c_u_pn_p_player_controller.html#abdb225f645863dd6ec54eb5098ceb15e',1,'UPNP::CUPnPPlayerController']]],
+  ['resolver_16',['Resolver',['../d7/d3a/class_x_f_i_l_e_1_1_c_s_m_b_zeroconf_servers.html#abe4f5c6e473fabd9a7325ab2f5448918',1,'XFILE::CSMBZeroconfServers']]],
+  ['result_17',['Result',['../df/d76/class_test_game_client_cheats.html#a2520f72c051a10e4560b00ce178cc1dd',1,'TestGameClientCheats']]],
+  ['rssurls_18',['RssUrls',['../d8/d30/_rss_manager_8h.html#a99222d53b318f188acd26f0947e3345d',1,'RssManager.h']]],
+  ['rules_19',['Rules',['../d6/d0f/class_c_database_query_rule_combination.html#acf4d306847b8fd4f6c871b75c3b7617f',1,'CDatabaseQueryRuleCombination']]],
+  ['runner_20',['Runner',['../d7/d3a/class_x_f_i_l_e_1_1_c_s_m_b_zeroconf_servers.html#a340ed04b587842b2b8ce7eb2f158b42c',1,'XFILE::CSMBZeroconfServers']]]
+];

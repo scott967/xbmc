@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['r_20number_20of_20pixels_20measured_20from_20the_20right_0',['r number of pixels measured from the right',['../db/d56/class_c_g_u_i_control_factory.html#autotoc_md478',1,'']]],
+  ['radio_20button_20control_1',['Radio button control',['../d8/d26/_radio_button_control.html',1,'skin_controls']]],
+  ['ranges_20control_2',['Ranges Control',['../d4/dcd/_ranges__control.html',1,'skin_controls']]],
+  ['rds_3',['RDS',['../d5/d11/modules__infolabels_boolean_conditions.html#modules__infolabels_boolean_conditions_RDS',1,'']]],
+  ['readability_4',['3.7. Exceptions to the Formatting Rules For Better Readability',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1240',1,'']]],
+  ['receiving_20joystick_20events_5',['2. Receiving joystick events',['../d9/dea/group__cpp__kodi__addon__peripheral___docs___lifetime___receiving.html#autotoc_md28',1,'']]],
+  ['reference_20types_6',['5.3. Pointer and reference types',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1247',1,'']]],
+  ['rendering_20control_7',['Add-on Rendering control',['../d4/d1e/_addon__rendering_control.html',1,'skin_controls']]],
+  ['repeated_20input_8',['Repeated input',['../df/d17/group__cpp__kodi__addon__peripheral___docs___controller_input___joystick_driver_fuckery.html#autotoc_md19',1,'']]],
+  ['resize_20control_9',['Resize control',['../dd/d53/_resize__control.html',1,'skin_controls']]],
+  ['restrictions_10',['Restrictions',['../d9/d53/_image__control.html#Image_Control_sect2',1,'Image Size and Type Restrictions'],['../db/d1b/_multi_image__control.html#MultiImage_Control_sect2',1,'Image Size and Type Restrictions']]],
+  ['retropad_11',['6. Translating Kodi controller to libretro&apos;s &quot;RetroPad&quot;',['../db/d99/group__cpp__kodi__addon__peripheral___docs___lifetime___translating.html#autotoc_md32',1,'']]],
+  ['retroplayer_12',['RetroPlayer',['../d5/d11/modules__infolabels_boolean_conditions.html#modules__infolabels_boolean_conditions_RetroPlayer',1,'']]],
+  ['revision_20history_13',['Revision History',['../dc/d20/_mover__control.html#Mover_Control_sect4',1,'Revision History'],['../d4/dcd/_ranges__control.html#Ranges_Control_sect3',1,'Revision History'],['../dd/d53/_resize__control.html#Resize_Control_sect4',1,'Revision History'],['../d9/dd3/_slider__control.html#Slider_Control_revhistory',1,'Revision History']]],
+  ['revision_20history_14',['Additional revision history',['../d2/dd9/window_ids.html#window_ids_rm',1,'']]],
+  ['revision_20history_20for_20infolabels_20and_20boolean_20conditions_15',['Additional revision history for Infolabels and Boolean Conditions',['../d5/d11/modules__infolabels_boolean_conditions.html#modules_rm_infolabels_booleans',1,'']]],
+  ['revisions_16',['Revisions',['../d7/d9a/revisions.html',1,'']]],
+  ['right_17',['r number of pixels measured from the right',['../db/d56/class_c_g_u_i_control_factory.html#autotoc_md478',1,'']]],
+  ['rss_20control_18',['RSS control',['../de/dd5/_r_s_s_feed__control.html#RSS_feed_Control_sect2_1',1,'']]],
+  ['rss_20ticker_19',['RSS ticker',['../de/dd5/_r_s_s_feed__control.html',1,'skin_controls']]],
+  ['rss_20ticker_20settings_20',['RSS ticker settings',['../de/dd5/_r_s_s_feed__control.html#RSS_feed_Control_sect1',1,'']]],
+  ['rssfeeds_20xml_21',['RssFeeds.xml',['../de/dd5/_r_s_s_feed__control.html#RSS_feed_Control_sect2_3',1,'']]],
+  ['rules_20for_20better_20readability_22',['3.7. Exceptions to the Formatting Rules For Better Readability',['../d0/d14/md__2github_2workspace_2docs_2_c_o_d_e___g_u_i_d_e_l_i_n_e_s.html#autotoc_md1240',1,'']]]
+];

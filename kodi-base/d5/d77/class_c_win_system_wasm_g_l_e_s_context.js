@@ -1,0 +1,28 @@
+var class_c_win_system_wasm_g_l_e_s_context =
+[
+    [ "CWinSystemWasmGLESContext", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a81c1308aebf1ccda27ee74a23227fc3e", null ],
+    [ "~CWinSystemWasmGLESContext", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a6d28895ad31dc4c084b001a1c4ca309d", null ],
+    [ "CreateNewWindow", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a5be4fa676a6099656cd8ecba564de218", null ],
+    [ "DestroyWindow", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a086880a489626c3b64c50661c38f6c0c", null ],
+    [ "DestroyWindowSystem", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#acc7867250c581e62aa43d9f4bec6af83", null ],
+    [ "ForceFullScreen", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a3aec4f7115af15200c5560e38d72331c", null ],
+    [ "GetBufferAge", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a57a21d1eda6be1435833ea588054361d", null ],
+    [ "GetClipboardText", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#aaadeae0f0b730fdba4e6a0c798035d7c", null ],
+    [ "GetDisplayHDRCapabilities", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a5a1d42f9cbc9c8dce55ba08f72a4f3d3", null ],
+    [ "GetDisplayLatency", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a13472ddb9bb4340869fdaa9ae5404ee3", null ],
+    [ "GetOSScreenSaverImpl", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a4f4902e7b003e88f8ffab32d05cf97f7", null ],
+    [ "GetRenderSystem", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a9a3647464fd2da2bd9fdfed3e0085841", null ],
+    [ "GetVideoSync", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#afd1009f0e67a870901dc68818d15e133", null ],
+    [ "HasCursor", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a2a953603ff36bfccbf94183bb3ad8262", null ],
+    [ "InitWindowSystem", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a6eba7bd8ce2ae0e1ccb3eddabd716b56", null ],
+    [ "IsHDRDisplay", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#abe3cf57fa52c7761b428de9b2df11e16", null ],
+    [ "MessagePump", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a6f8c0d9a081c663d199c51a68b8584f3", null ],
+    [ "PresentRenderImpl", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a2204671d428c397775bad9085b20745f", null ],
+    [ "Register", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a47c2844322abb4b432dfd97cceb6c483", null ],
+    [ "ResizeWindow", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#aac93de83ab7b59bdafd39fa9b234083f", null ],
+    [ "SetFullScreen", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#af3838b5f6fe8e36923509e17cb210e5a", null ],
+    [ "SetVSyncImpl", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a3a58170e7062a84935f40dc67dcb34c1", null ],
+    [ "SupportsTextureSwizzle", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#aa18a1a4b8ae5d83bc4b1bf1d7d7821e4", null ],
+    [ "Unregister", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a7a6da01545a61cfc2127a6404fd35fd2", null ],
+    [ "UseNativeKeyboard", "d5/d77/class_c_win_system_wasm_g_l_e_s_context.html#a8409e224fd3bd2eda54a291c70641900", null ]
+];
