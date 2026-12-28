@@ -112,6 +112,11 @@ CGUIViewStateWindowVideoNav::CGUIViewStateWindowVideoNav(const CFileItemList& it
             LABEL_MASKS(
                 "%T", "%c", "%L",
                 "%c")); // Title, Actor's appearances (Relevance) | Label, Actor's appearances (Relevance)
+        AddSortMethod(
+            SortBy::RANDOM, 590,
+            LABEL_MASKS(
+                "%T", "%c", "%L",
+                "%c")); // Title, Actor's appearances (Relevance) | Label, Actor's appearances (Relevance)
         SetSortMethod(SortBy::LABEL);
 
         const CViewState* viewState =
